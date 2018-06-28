@@ -11,7 +11,7 @@ It uses OpenGL to render all graphic component. Therefore, it inevitably disagre
 1. "Graphic.h" use Win API, which only store all the pixels. OpenGL, however has to store all vertices. Hence, to erase something, "Graphic.h" will set pixels to background color, while OpenGL will delete 2 vertices.  This means OpenGL will be a little hard to separate a line(a feature that will be added). 
 2. It is deprecated to clear the screen and to re-draw, since OpenGL has stored all vertices in memory. 
 
-All Wikis
+# All Wikis
 - [How to Compile](https://github.com/linwe2012/CProject/wiki/How-To-Compile)
 
 - [Dynamic Object](https://github.com/linwe2012/OpenGLGraph/wiki/Dynamic-Object)
