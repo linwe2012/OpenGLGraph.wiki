@@ -11,6 +11,7 @@ initialize graph
 |`_allowCamera`|allow camera movement when program is started|
 |`_anti_aliasing`|anti aliasing using 4 buffers|
 
+
 ```c++
 void MovePen(double x, double y, GLfloat z=0.0f);
 void DrawLine(double dx, double dy, GLfloat dz = 0.0f);
@@ -21,6 +22,7 @@ void DrawLine(double dx, double dy, GLfloat dz = 0.0f);
 | `x`       | x position  |
 | `y`       | y position  |
 | `z`       | z position  |
+
 
 ```c++
 void SetPenColor(int RGB_Start, float Start_opacity = 1.0f, int RGB_End = -1, float End_opacity=1.0f);
@@ -36,6 +38,7 @@ void SetPenColor(int RGB_Start, float Start_opacity = 1.0f, int RGB_End = -1, fl
 
 
 ## Featured Functions
+
 
 ### Camera Enable
 
@@ -53,6 +56,7 @@ note:
 >
 > escape key will cancel camera
 
+
 ### Cancel Camera
 
 ```c++
@@ -69,6 +73,7 @@ disable camera, which gives back all control to user.
 | ------------------------- | ---------------------------- |
 | `#define GLGH_BACK 0`     | Move Back to origin position |
 | `#define GLGH_FORWARDS 1` | Stay exactly where it is     |
+
 
 ### Move Camera
 
